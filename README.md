@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi there, I'm Jakub! 👋
 
-<!--
-**JakubDol7/JakubDol7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a first-year Computer Science student.
 
-Here are some ideas to get you started:
+### 💻 Currently working on & learning
+- 🐍 **Python** – scripting, problem solving, and foundational programming
+- 🐧 **Linux** – system administration, command line, and virtual machines (Ubuntu, Kali)
+- 🔀 **Git & GitHub** – version control and collaborative workflows
+- 📐 **Math & Logic** – mathematical analysis, discrete logic, and physics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Environment
+- **Editor:** VS Code & PyCharm
+- **OS:** Windows & Linux (VirtualBox)
+- **Version Control:** Git
+
+### 🔭 Future goals
+- Building hands-on projects to grow my portfolio
+- Completing an IT internship abroad in the future
+- Exploring entrepreneurship and tech startups
+
+### 📫 How to reach me
+- Email: *kubad2006@gmail.com*
